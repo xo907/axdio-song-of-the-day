@@ -1,0 +1,22 @@
+.sd { max-width: 560px; margin: 0 auto; padding: 28px 20px 48px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+.sd-day { color: #f472b6; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 12px; margin: 0; }
+.sd-art { width: min(300px, 72vw); aspect-ratio: 1; border-radius: 14px; background: var(--elev-2) center / cover no-repeat; box-shadow: 0 12px 40px rgba(0,0,0,.45); }
+.sd-title { margin: 12px 0 0; font-size: 26px; }
+.sd-dim { color: var(--text-2); margin: 0; }
+.sd-by { color: var(--text-3); font-size: 13px; margin: 0; }
+.sd-play { display: inline-flex; align-items: center; gap: 6px; border: 0; border-radius: 999px; padding: 12px 28px; background: var(--accent, #1db954); color: #000; font-weight: 800; font-size: 15px; cursor: pointer; margin-top: 8px; }
+.sd-play svg { width: 18px; height: 18px; fill: currentColor; }
+.sd-react { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.sd-react button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--elev); color: var(--text); border-radius: 999px; padding: 6px 12px; font-size: 18px; cursor: pointer; transition: transform .1s; }
+.sd-react button b { font-size: 13px; color: var(--text-2); }
+.sd-react button:active { transform: scale(.94); }
+.sd-react button.sd-on { border-color: #f472b6; background: color-mix(in srgb, #f472b6 20%, var(--elev)); }
+.sd-hint { color: var(--text-3); font-size: 13px; }
+.sd h2 { align-self: flex-start; font-size: 16px; margin: 20px 0 4px; }
+.sd-past { width: 100%; display: flex; flex-direction: column; gap: 4px; }
+.sd-item { display: flex; gap: 12px; align-items: center; text-align: left; background: none; border: 0; color: var(--text); padding: 6px; border-radius: 8px; cursor: pointer; }
+.sd-item:hover { background: var(--elev); }
+.sd-item i { width: 44px; height: 44px; border-radius: 6px; background: var(--elev-2) center / cover no-repeat; flex-shrink: 0; }
+.sd-item span { display: flex; flex-direction: column; min-width: 0; }
+.sd-item b, .sd-item small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sd-item small { color: var(--text-3); }

@@ -1,0 +1,26 @@
+{
+  "id": "song-of-the-day",
+  "name": "Song of the Day",
+  "version": "1.0.0",
+  "description": "One song a day for everyone on the server, on the home page. Listeners react to it with an emoji and can suggest tomorrow's song from any song's menu: tomorrow's pick comes from their suggestions, or from the whole library when nobody suggested one. The last week's songs are a tap away, and the server's Discord or webhook can announce each new one.",
+  "author": "xo907",
+  "license": "MIT",
+  "homepage": "https://github.com/xo907/axdio-song-of-the-day",
+  "axdio": "2.12.0",
+  "api": 2,
+  "category": "social",
+  "tags": ["daily", "discovery", "reactions", "community"],
+  "icon": "store/icon.png",
+  "server": "server.py",
+  "app": { "scripts": ["song-of-the-day.js"], "styles": ["song-of-the-day.css"] },
+  "settings": {
+    "id": "song-of-the-day",
+    "title": "Song of the Day",
+    "fields": [
+      { "key": "song_of_the_day_suggestions", "type": "bool", "label": "Let listeners suggest songs", "default": true,
+        "public": true, "help": "Tomorrow's song is picked from today's suggestions when there are any." },
+      { "key": "song_of_the_day_announce", "type": "bool", "label": "Announce each new song", "default": false,
+        "help": "Sends it to the server's Discord or webhook notifications." }
+    ]
+  }
+}
